@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="pagina.js" defer></script>
+    <script src="sprite.js" defer></script>
+</head>
+<body onload="startGame()">
+   
+    <div id="gameContainer">
+        <div class="controls">
+            <div class="row">
+                <button id="moveup" onmousedown="startMove('up')" onmouseup="stopMove('up')" onmouseleave="stopMove('up')" ontouchstart="startMove('up')" ontouchend="stopMove('up')">Su</button>
+            </div>
+           
+            <div class="row">
+                <button id="moveleft" onmousedown="startMove('left')" onmouseup="stopMove('left')" onmouseleave="stopMove('left')" ontouchstart="startMove('left')" ontouchend="stopMove('left')">Sinistra</button>
+                <button id="moveright" onmousedown="startMove('right')" onmouseup="stopMove('right')" onmouseleave="stopMove('right')" ontouchstart="startMove('right')" ontouchend="stopMove('right')">Destra</button>
+            </div>
+            <div class="row">
+                <button id="movedown" onmousedown="startMove('down')" onmouseup="stopMove('down')" onmouseleave="stopMove('down')" ontouchstart="startMove('down')" ontouchend="stopMove('down')">Giù</button>
+            </div>
+        </div>
+    </div>
+   
+</body>
+</html>
