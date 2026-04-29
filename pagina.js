@@ -16,7 +16,8 @@ var myGameArea = {
         this.canvas.width = 1000;
         this.canvas.height = 400;
         this.context = this.canvas.getContext("2d");
-        document.body.insertBefore(this.canvas, document.body.childNodes[0]);
+        var gameContainer = document.getElementById("gameContainer");
+        gameContainer.insertBefore(this.canvas, gameContainer.firstChild);
         this.frameNo = 0;
         // Chiama la funzione updateGameArea ogni 20 millisecondi
         this.interval = setInterval(updateGameArea, 20);
@@ -139,7 +140,7 @@ function updateGameArea() {
     }
     myGameArea.clear();
     myGameArea.frameNo += 1;
-    if (myGameArea.frameNo == 1 || everyinterval(70)) {
+    if (myGameArea.frameNo == 1 || everyinterval(100)) {
         x = myGameArea.canvas.width;
         minHeight = 20;
         maxHeight = 200;

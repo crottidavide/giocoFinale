@@ -7,6 +7,16 @@ body {
     text-align: center;
     background-color: black;
 }
+#gameWrapper {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+#sideImage {
+    margin-left: 20px;
+    width: 200px;
+    height: 450px;
+}
 .controls {
     margin-top: 20px;      
     text-align: center;    
